@@ -14,7 +14,7 @@ In Prism Launcher, click 'Add Instance' in the top left corner. Then, click 'Imp
 
 The pack will download and you will be able to play!
 
-# # Common Issues
+## Common Issues
 If you open the pack and it doesn't work, a quick fix may be to double check you are using the correct instance of Java. Minecraft versions 1.18 and later require Java 17, which can be [installed here.](https://adoptium.net/)
 
 
