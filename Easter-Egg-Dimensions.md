@@ -3,6 +3,7 @@
 - Key: ant
 - Introduced In: 20w14infinite, Infinity Plus 1.0
 
+The world of the Ant is a barren, white concrete plane stretching endlessly into the beyond. Its sole feature is a single block, An Ant. An Ant simulates Langton's Ant, which, when right clicked, begins to wander the plane transforming blocks underneath from white concrete to black, back again. The Ant is unbreakable, and will destroy any block in the way of its sole purpose.
 
 ## Chaos
 - Key: chaos
@@ -13,6 +14,8 @@
 - Key: content
 - Introduced In: 20w14infinite, Infinite Dimensions 1.8.3, Infinity Plus 1.1
 
+The Content dimension is comprised of single, familiarly shaped, island in the void, stocked with only a chest of rare resources and a single Oak Tree. A brave explorer might be tempted to live out their life in the dimension, using its meager resources to create something beautiful in the void.
+
 ## Checkerboard
 - Key: checkerboard
 - Introduced In: Infinite Dimensions Alpha, Infinity Plus 1.0
@@ -22,9 +25,13 @@
 - Key: credits
 - Introduced In: 20w14infinite, Infinite Dimensions Alpha, Infinity Plus 1.0
 
+The Credits dimension pays homage to those who made this experience possible.
+
 ## Debug
 - Key: debug
 - Introduced In: Infinite Dimensions Alpha, Infinity Plus 1.0
+
+The Debug dimension generates an impossible grid of every block and every state in the game.
 
 ## Elephants
 - Key: elephants
@@ -47,8 +54,11 @@ Composed of Boxes of Infinite Books, the Infinite Library is an endlessly repeat
 - Introduced In: 20w14infinite, Infinity Plus 1.1
 
 ## Pride
+![2024-03-29_10 40 09](https://github.com/cassiancc/Infinity-Plus/assets/106419675/96f4b5ec-4de2-48c5-8608-d55011429dd9)
 - Key: pride
 - Introduced In: Infinite Dimensions Alpha, Infinity Plus 1.0
+
+The Pride dimension is an impossible paradise. Explorers will note the literal "rainbow road" of dyed wool, the pink sky and vibrant natural life.
 
 ## Random Forest
 - Key: random_forest
