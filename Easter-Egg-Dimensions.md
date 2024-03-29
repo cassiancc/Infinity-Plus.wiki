@@ -49,7 +49,7 @@ The Debug dimension generates an impossible grid of every block and every state 
 - Introduced In: Infinite Dimensions Alpha, Infinity Plus 1.0
 
 ## Library
-![2024-03-24_15 39 34](https://github.com/cassiancc/Infinity-Plus/assets/106419675/3d4ac34d-a432-4907-8ca1-e652a1ee808d)
+![2024-03-24_15 39 34](https://cdn.modrinth.com/data/GPvoxgcE/images/f8edcf026aa5a91715cdd0852742e675da32897f.png)
 - Key: library
 - Introduced in: 20w14infinite, Infinite Dimension 1.8.3, Infinity Plus 1.1
 
