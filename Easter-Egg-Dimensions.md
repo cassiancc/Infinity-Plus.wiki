@@ -9,9 +9,8 @@
 - Introduced In: Infinite Dimensions Alpha, Infinity Plus 1.0
 
 ## Content
-
-- Key: content
 ![2024-03-23_17 03 32](https://github.com/cassiancc/Infinity-Plus/assets/106419675/85f28260-7818-47a3-99a4-099198b8f553)
+- Key: content
 - Introduced In: 20w14infinite, Infinite Dimensions 1.8.3, Infinity Plus 1.1
 
 ## Checkerboard
