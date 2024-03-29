@@ -3,7 +3,7 @@
 - Introduced In: 20w14infinite, Infinity Plus 1.0
 
 ## Chaos
-- chaos
+- Key: chaos
 - Introduced In: Infinite Dimensions Alpha, Infinity Plus 1.0
 
 ## Content
@@ -42,7 +42,7 @@ Composed of Boxes of Infinite Books, the Infinite Library is an endlessly repeat
 - Introduced In: Infinite Dimensions Alpha, Infinity Plus 1.0
 
 ## Random Forest
-- random_forest
+- Key: random_forest
 - Introduced In: Infinite Dimensions Alpha, Infinity Plus 1.0
 
 ## Skygrid
@@ -50,7 +50,7 @@ Composed of Boxes of Infinite Books, the Infinite Library is an endlessly repeat
 - Introduced In: Infinite Dimensions Alpha, Infinity Plus 1.0
 
 ## Slime
-- slime
+- Key: slime
 - Introduced In: Infinite Dimensions Alpha, Infinity Plus 1.0
 
 ## Spiral
