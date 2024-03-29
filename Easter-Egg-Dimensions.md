@@ -77,8 +77,11 @@ The Pride dimension is an impossible paradise. Explorers will note the literal "
 - Introduced In: Infinite Dimensions Alpha, Infinity Plus 1.0
 
 ## Sponge
+![2024-03-29_10 41 37](https://github.com/cassiancc/Infinity-Plus/assets/106419675/47fb414c-9fee-40d7-bed1-c761375618d1)
 - Key: sponge
 - Introduced In: 20w14infinite, Infinite Dimensions Alpha, Infinity Plus 1.0
+
+What could have prompted the strange uniformity of the Sponge Dimension is unknowable. Its stark, unnatural appearance and orange-tinted sky make it a sight to behold.
 
 ## Terminal
 ![2024-03-28_16 14 44](https://github.com/cassiancc/Infinity-Plus/assets/106419675/5145a0d3-f40c-48f7-945b-48e684371228)
