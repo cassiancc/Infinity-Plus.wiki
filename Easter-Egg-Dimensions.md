@@ -1,13 +1,17 @@
 ## Ant
+![2024-03-24_12 18 30](https://github.com/cassiancc/Infinity-Plus/assets/106419675/d8cec8f6-2115-4a6e-ac8d-ac5951cc4a7f)
 - Key: ant
 - Introduced In: 20w14infinite, Infinity Plus 1.0
+
 
 ## Chaos
 - Key: chaos
 - Introduced In: Infinite Dimensions Alpha, Infinity Plus 1.0
 
 ## Content
+
 - Key: content
+![2024-03-23_17 03 32](https://github.com/cassiancc/Infinity-Plus/assets/106419675/85f28260-7818-47a3-99a4-099198b8f553)
 - Introduced In: 20w14infinite, Infinite Dimensions 1.8.3, Infinity Plus 1.1
 
 ## Checkerboard
@@ -15,6 +19,7 @@
 - Introduced In: Infinite Dimensions Alpha, Infinity Plus 1.0
 
 ## Credits
+![2024-03-24_16 57 32](https://github.com/cassiancc/Infinity-Plus/assets/106419675/25a6d455-947e-4989-8c5d-8ac8cccfc4e8)
 - Key: credits
 - Introduced In: 20w14infinite, Infinite Dimensions Alpha, Infinity Plus 1.0
 
@@ -62,5 +67,6 @@ Composed of Boxes of Infinite Books, the Infinite Library is an endlessly repeat
 - Introduced In: 20w14infinite, Infinite Dimensions Alpha, Infinity Plus 1.0
 
 ## Terminal
+![2024-03-28_16 14 44](https://github.com/cassiancc/Infinity-Plus/assets/106419675/5145a0d3-f40c-48f7-945b-48e684371228)
 - Key: terminal
 - Introduced In: 20w14infinite, Infinity Plus 1.6
