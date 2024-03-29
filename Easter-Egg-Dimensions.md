@@ -6,8 +6,12 @@
 The world of the Ant is a barren, white concrete plane stretching endlessly into the beyond. Its sole feature is a single block, An Ant. An Ant simulates Langton's Ant, which, when right clicked, begins to wander the plane transforming blocks underneath from white concrete to black, back again. The Ant is unbreakable, and will destroy any block in the way of its sole purpose.
 
 ## Chaos
+![2024-03-29_10 43 14](https://github.com/cassiancc/Infinity-Plus/assets/106419675/2be770e0-481e-44c7-88c9-bfbeb2ba3cc9)
+
 - Key: chaos
 - Introduced In: Infinite Dimensions Alpha, Infinity Plus 1.0
+
+The Chaos dimension is perhaps the most stark reminder of the multiverse's penchant for randomness. The terrain is completely random generated, accented by a harsh green sky.
 
 ## Content
 ![2024-03-23_17 03 32](https://github.com/cassiancc/Infinity-Plus/assets/106419675/85f28260-7818-47a3-99a4-099198b8f553)
@@ -17,8 +21,11 @@ The world of the Ant is a barren, white concrete plane stretching endlessly into
 The Content dimension is comprised of single, familiarly shaped, island in the void, stocked with only a chest of rare resources and a single Oak Tree. A brave explorer might be tempted to live out their life in the dimension, using its meager resources to create something beautiful in the void.
 
 ## Checkerboard
+![2024-03-29_10 44 30](https://github.com/cassiancc/Infinity-Plus/assets/106419675/dfa47757-3386-40fc-9fe3-6d35396d3e0b)
 - Key: checkerboard
 - Introduced In: Infinite Dimensions Alpha, Infinity Plus 1.0
+
+The Checkerboard is perhaps the opposite of the Chaos dimension. Peak uniformity, a perfect pattern of black and white squares, accented by black and white trees. The denizens of this dimension are quite violent, if provoked.
 
 ## Credits
 ![2024-03-24_16 57 32](https://github.com/cassiancc/Infinity-Plus/assets/106419675/25a6d455-947e-4989-8c5d-8ac8cccfc4e8)
