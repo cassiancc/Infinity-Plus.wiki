@@ -42,6 +42,11 @@
 
 Composed of Boxes of Infinite Books, the Infinite Library is an endlessly repeating dimension. It can become easy to lose one's way, left to wander its infinite halls. The Box of Infinite Books, exclusive to the dimension, generates a random book when right clicked.
 
+## Missing
+![2024-03-25_12 11 05](https://github.com/cassiancc/Infinity-Plus/assets/106419675/440a330f-e01c-4ea8-9b75-a27ff912dab3)
+- Key: missing
+- Introduced In: 20w14infinite, Infinity Plus 1.1
+
 ## Pride
 - Key: pride
 - Introduced In: Infinite Dimensions Alpha, Infinity Plus 1.0
