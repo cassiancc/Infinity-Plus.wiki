@@ -13,6 +13,13 @@ The world of the Ant is a barren, white concrete plane stretching endlessly into
 
 The Chaos dimension is perhaps the most stark reminder of the multiverse's penchant for randomness. The terrain is completely random generated, accented by a harsh green sky.
 
+## Classic
+
+- Key: classic
+- Introduced In: Infinite Dimensions 1.10.2, Infinity Plus 1.8
+
+The Classic dimension is a reminder of a world long since left behind. Adventures may note its classic structures and nostalgic terrain.
+
 ## Content
 ![2024-03-23_17 03 32](https://github.com/cassiancc/Infinity-Plus/assets/106419675/85f28260-7818-47a3-99a4-099198b8f553)
 - Key: content
