@@ -52,8 +52,6 @@ The Credits dimension pays homage to those who made this experience possible.
 - Key: custom
 - Introduced In: 20w14infinite, Infinity Plus 1.10
 
-The Content dimension is comprised of single, familiarly shaped, island in the void, stocked with only a chest of rare resources and a single Oak Tree. A brave explorer might be tempted to live out their life in the dimension, using its meager resources to create something beautiful in the void.
-
 ## Debug
 ![2024-05-04_17 28 47](https://github.com/cassiancc/Infinity-Plus/assets/106419675/9d839cc3-f551-4c8d-86c5-b26d706a0145)
 - Key: debug
