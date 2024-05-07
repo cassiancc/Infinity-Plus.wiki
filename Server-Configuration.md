@@ -14,8 +14,11 @@ Infinity Plus comes pre-packaged as a ZIP file with everything but the official 
     - Minecraft Version: 1.20.1
     - Fabric Version: 0.15.10 (highest should work)
 - Download [Packwiz Installer](https://github.com/packwiz/packwiz-installer/releases/download/v0.5.14/packwiz-installer.jar) and [Packwiz Bootstrapper](https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar) to your server's directory.
-- Run the command `java -jar packwiz-installer-bootstrap.jar -g -s server https://asphodel.cc/packwiz/Modrinth/Infinity-Plus/pack.toml` to automatically download all the server mods.
-- You can then start the server normally. You can either re-run the `java -jar packwiz-installer-bootstrap.jar -g -s server https://asphodel.cc/packwiz/Modrinth/Infinity-Plus/pack.toml` command to update your pack manually, or add it to your start script below.
+- Run the following command to automatically download all the server mods:
+```
+java -jar packwiz-installer-bootstrap.jar -g -s server https://asphodel.cc/packwiz/Modrinth/Infinity-Plus/pack.toml
+```
+- You can then start the server normally. You can either re-run the previous command to update your pack manually, or add it to your start script as directed below to automatically update the server whenever it restarts.
 
 
 ## Linux Start Script
