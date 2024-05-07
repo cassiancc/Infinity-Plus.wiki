@@ -2,7 +2,15 @@ As Infinity Plus makes use of Packwiz, creating and updating an Infinity Plus se
 
 ## Standard Install
 
-- Use the [Fabric Installer](https://fabricmc.net/use/installer/) to create a basic Fabric server in the directory of your choice.
+### Using the Server ZIP
+Infinity Plus comes pre-packaged as a ZIP file with everything but the official Minecraft server files included.
+- Download the [Server Instance](https://github.com/cassiancc/Infinity-Plus/releases/download/v1.10.2/Infinity.Plus.Server.zip) from GitHub, and extract it.
+- Download the [Minecraft server file](https://piston-data.mojang.com/v1/objects/84194a2f286ef7c14ed7ce0090dba59902951553/server.jar) from Mojang.
+- Launch the server by running `start.bat` (Windows) or `start.sh` (Linux)
+
+### Using the Fabric Installer
+
+- Use the [Fabric Installer](https://fabricmc.net/use/installer/) to create a basic Fabric server in the directory of your choice. Make sure to click the button to download a copy of Minecraft's server.
     - Minecraft Version: 1.20.1
     - Fabric Version: 0.15.10 (highest should work)
 - Download [Packwiz Installer](https://github.com/packwiz/packwiz-installer/releases/download/v0.5.14/packwiz-installer.jar) and [Packwiz Bootstrapper](https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar) to your server's directory.
