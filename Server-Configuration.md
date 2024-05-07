@@ -6,7 +6,7 @@ As Infinity Plus makes use of Packwiz, creating and updating an Infinity Plus se
 Infinity Plus comes pre-packaged as a ZIP file with everything but the official Minecraft server files included.
 - Download the [Server Instance](https://github.com/cassiancc/Infinity-Plus/releases/download/v1.10.2/Infinity.Plus.Server.zip) from GitHub, and extract it.
 - Download the [Minecraft server file](https://piston-data.mojang.com/v1/objects/84194a2f286ef7c14ed7ce0090dba59902951553/server.jar) from Mojang.
-- Launch the server by running `start.bat` (Windows) or `start.sh` (Linux)
+- Launch the server by running `start.bat` (Windows) or `start.sh` (Linux). The server will automatically update whenever Infinity Plus is updated.
 
 ### Using the Fabric Installer
 
