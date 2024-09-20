@@ -12,6 +12,11 @@ The world of the Ant is a barren, white concrete plane stretching endlessly into
 
 Because if Windows users get a terminal, Linux users do too!
 
+## Blue
+![2024-09-20_11 29 14](https://github.com/user-attachments/assets/6e16db24-712d-4e1f-a65a-100bbe381262)
+- Key: blue
+- Introduced In: Infinite Dimensions/Infinity Plus 1.10.6
+
 ## Chaos
 ![2024-03-29_10 43 14](https://github.com/cassiancc/Infinity-Plus/assets/106419675/2be770e0-481e-44c7-88c9-bfbeb2ba3cc9)
 - Key: chaos
@@ -66,6 +71,11 @@ The Debug dimension generates an impossible grid of every block and every state 
 
 What do you know, it does contain elephants!
 
+## Green
+![2024-09-20_11 29 47](https://github.com/user-attachments/assets/d932482e-a56e-4860-990f-4ac6f7083ee2)
+- Key: green
+- Introduced In: Infinite Dimensions/Infinity Plus 1.10.6
+
 ## Hills
 ![2024-05-04_17 22 38](https://github.com/cassiancc/Infinity-Plus/assets/106419675/61d619dd-6723-4c48-91b2-a75a9ee46997)
 - Key: hills
@@ -100,6 +110,11 @@ The Pride dimension is an impossible paradise. Explorers will note the literal "
 
 - Key: random_forest
 - Introduced In: Infinite Dimensions Alpha, Infinity Plus 1.0
+
+## Red
+![2024-09-20_11 29 05](https://github.com/user-attachments/assets/7b54f667-512a-4979-af9d-e1849ad8e624)
+- Key: red
+- Introduced In: Infinite Dimensions/Infinity Plus 1.10.6
 
 ## Skygrid
 ![2024-05-04_17 18 06](https://github.com/cassiancc/Infinity-Plus/assets/106419675/c8c27787-bee3-4847-8d89-520439c03d94)
