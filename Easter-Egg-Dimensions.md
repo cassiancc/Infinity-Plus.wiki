@@ -1,3 +1,6 @@
+> [!NOTE]
+> The intent of Easter Egg Dimensions is for them to be found naturally during play. This list is provided for your curiosity and reference material, but goes against the intent of the mod's exploration mechanics.
+
 ## Ant
 ![2024-03-24_12 18 30](https://github.com/cassiancc/Infinity-Plus/assets/106419675/d8cec8f6-2115-4a6e-ac8d-ac5951cc4a7f)
 - Key: ant
