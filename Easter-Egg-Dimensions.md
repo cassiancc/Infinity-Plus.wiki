@@ -1,6 +1,8 @@
 > [!NOTE]
 > The intent of Easter Egg Dimensions is for them to be found naturally during play. This list is provided for your curiosity and reference material, but goes against the intent of the mod's exploration mechanics.
 
+Like the snapshot that inspired the mod, Infinite Dimensions contains its own list of Easter Egg dimensions. Some of the ones present in the original mod were brought back, and others were created for the mod itself. Infinity Plus adds on to the list of dimensions added in Infinite Dimensions through the Ultimate Content Mod. This list serves as a reference for your exploration.
+
 ## Ant
 ![2024-03-24_12 18 30](https://github.com/cassiancc/Infinity-Plus/assets/106419675/d8cec8f6-2115-4a6e-ac8d-ac5951cc4a7f)
 - Key: ant
